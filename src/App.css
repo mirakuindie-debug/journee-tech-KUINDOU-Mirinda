@@ -24,7 +24,7 @@ body {
 
 header {
   background-color: #0f172a;
-  color: #211414;
+  color: #e6b5b5;
   padding: 16px;
   border-radius: 8px;
   margin-bottom: 16px;
@@ -38,7 +38,7 @@ nav {
 }
 
 nav a {
-  color: #edf1f6;
+  color: #e1eaf6;
   text-decoration: none;
   font-weight: bold;
   font-size: 0.95rem;
@@ -56,7 +56,7 @@ header h1 {
 
 header small {
   font-size: 0.9rem;
-  color: #374657;
+  color: #edf0f2;
   display: block;
 }
 
@@ -93,7 +93,7 @@ section h2 {
 }
 
 .chiffre-carte {
-  background-color: #425a71;
+  background-color: #fafbfc;
   padding: 10px 6px;
   border-radius: 6px;
 }
@@ -164,7 +164,7 @@ footer {
   text-align: center;
   padding: 16px 8px;
   margin-top: 16px;
-  color: #d3d9e2;
+  color: #fafbfc;
   font-size: 0.85rem;
 }
 
