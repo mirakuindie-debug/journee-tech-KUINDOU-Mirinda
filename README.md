@@ -70,6 +70,6 @@ git log --oneline
 
 
 
-git remote add origin https://github.com
+git remote add https://github.com/mirakuindie-debug/journee-tech-KUINDOU-Mirinda.git
 git branch -M main
 git push -u origin main
